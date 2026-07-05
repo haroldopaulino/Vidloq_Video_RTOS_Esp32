@@ -83,7 +83,7 @@ The Vidloq Stream Server can then expose the latest image, MJPEG debug stream, a
 
 If the board does not connect to Wi-Fi, confirm the SSID and password in `main/config.h`.
 
-If flashing fails, confirm `USB_SERIAL_PORT` in `main/config.h` matches the port shown.
+If flashing fails, confirm `USB_SERIAL_PORT` in `main/config.h` matches the port shown by the OS.
 
 If the server receives no video, confirm the Vidloq Stream Server is running on `sparqm.com:8000` and that the WebSocket endpoint `/device/video` is available.
 
