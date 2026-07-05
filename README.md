@@ -2,6 +2,8 @@
 
 Vidloq Video is the RTOS firmware for the ESP32-CAM video node used by the Vidloq streaming system. The firmware captures camera frames and sends them to the Vidloq Stream Server through a WebSocket connection.
 
+<img width="1672" height="941" alt="Vidloq_Video" src="https://github.com/user-attachments/assets/2a7dccb9-5fe2-4e26-835a-09abdad0b19c" />
+
 ## What This Project Does
 
 - Connects the ESP32-CAM to a configured Wi-Fi network.
@@ -81,7 +83,7 @@ The Vidloq Stream Server can then expose the latest image, MJPEG debug stream, a
 
 If the board does not connect to Wi-Fi, confirm the SSID and password in `main/config.h`.
 
-If flashing fails, confirm `USB_SERIAL_PORT` in `main/config.h` matches the port shown by macOS.
+If flashing fails, confirm `USB_SERIAL_PORT` in `main/config.h` matches the port shown.
 
 If the server receives no video, confirm the Vidloq Stream Server is running on `sparqm.com:8000` and that the WebSocket endpoint `/device/video` is available.
 
